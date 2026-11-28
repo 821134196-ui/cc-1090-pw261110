@@ -32,3 +32,6 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# 页缓存教学模型的模拟磁盘镜像
+.simdisk/
